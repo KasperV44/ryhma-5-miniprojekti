@@ -32,4 +32,5 @@ A Python-based reference management application developed as part of a universit
 - Customer collaboration and requirements communication.
 
 
+
 [MIT](LICENSE)
